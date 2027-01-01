@@ -191,6 +191,8 @@ Note that this paper list is **under active maintaince**. Free free to open an i
 - [Exploring Collaboration Mechanisms for LLM Agents: A Social Psychology View](https://openreview.net/forum?id=ueqTjOcuLc)
 - [REX: Rapid Exploration and eXploitation for AI agents](https://openreview.net/forum?id=8TAGx549Ns)
 - [Emergence of Social Norms in Large Language Model-based Agent Societies](https://arxiv.org/abs/2403.08251)
+- [EMNLP'25] [Implicit Behavioral Alignment of Language Agents in High-Stakes Crowd Simulations](https://arxiv.org/abs/2509.16457) [[code](https://github.com/HATS-ICT/PersonaEvolve)] [[project](https://hats-ict.github.io/peba-asi/)]
+- [Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction](https://arxiv.org/abs/2611.10439)
 
 
 ### Experimental analysis
